@@ -7,8 +7,8 @@
 ## Aluno
 
 | Nome | Matrícula | Usuário do GitHub |
-| Jorge Douglas Andrade steel | 202268928 | JDouglassteel |
-|  |  |  |
+| --- | --- | --- |
+| Jorge Douglas Andrade Steel | 202268928 | JDouglassteel |
 
 ## O cenário
 
